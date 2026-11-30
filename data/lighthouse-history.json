@@ -961,6 +961,16 @@
       "lcp": 1.87,
       "cls": 0.046,
       "tbt": 0
+    },
+    {
+      "date": "2026-11-30",
+      "performance": 99,
+      "accessibility": 100,
+      "bestPractices": 96,
+      "seo": 100,
+      "lcp": 1.83,
+      "cls": 0,
+      "tbt": 2
     }
   ]
 }
